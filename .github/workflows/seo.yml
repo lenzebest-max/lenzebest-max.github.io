@@ -1,0 +1,33 @@
+name: Check both websites and tell search engines
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 9 * * *'
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: seo
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: node .github/seo/check.mjs
+      - name: Open, update or close the problem report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh issue list --state open --search 'in:title "Website check found problems"' --json number -q '.[0].number')
+          if [ -f .github/seo/report.md ]; then
+            if [ -n "$n" ]; then gh issue edit "$n" --body-file .github/seo/report.md; else gh issue create --title "Website check found problems" --body-file .github/seo/report.md; fi
+          elif [ -n "$n" ]; then gh issue close "$n" --comment "The check is clean again."; fi
+      - name: Remember what the pages look like
+        run: |
+          rm -f .github/seo/report.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/seo/state.json
+          git diff --cached --quiet || { git commit -qm "Daily website check"; git pull -q --rebase; git push -q; }

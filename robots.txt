@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://lenzebest-max.github.io/sitemap.xml
+Sitemap: https://lenzebest-max.github.io/riven-linux/sitemap.xml
