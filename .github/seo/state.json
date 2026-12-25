@@ -1,15 +1,14 @@
 {
  "month": "2026-12",
  "pages": {
-  "https://lenzebest-max.github.io/": "6922cbe1402cee08",
-  "https://lenzebest-max.github.io/assistant/": "5af9bc8808b8e882",
+  "https://lenzebest-max.github.io/": "896a4ca256f3a4d1",
+  "https://lenzebest-max.github.io/assistant/": "8f316d656f83e59d",
   "https://lenzebest-max.github.io/benchmarks/": "3b7c7d71d79cc265",
-  "https://lenzebest-max.github.io/desktop/": "90e8f62c0a5c67b8",
-  "https://lenzebest-max.github.io/models/": "d443786c70066b54",
-  "https://lenzebest-max.github.io/plans/": "a6334d54df0ec669",
-  "https://lenzebest-max.github.io/privacy/": "45ecefc310e9e64b",
+  "https://lenzebest-max.github.io/desktop/": "5a28b8faac553e95",
+  "https://lenzebest-max.github.io/models/": "8062627f12ed1286",
+  "https://lenzebest-max.github.io/plans/": "eb6672e9e608601d",
+  "https://lenzebest-max.github.io/privacy/": "8ba2800aa62f3456",
   "https://lenzebest-max.github.io/publications/": "4e8018b31b3535c6",
-  "https://lenzebest-max.github.io/questions/": "e195f8026d993694",
   "https://lenzebest-max.github.io/research/": "55510f499eaa14c7",
   "https://lenzebest-max.github.io/research/daylight-globe/": "81635aeffd4501ed",
   "https://lenzebest-max.github.io/research/fitting-a-model-into-8-gb/": "ce79427b7f4e6d94",
@@ -23,6 +22,6 @@
   "https://lenzebest-max.github.io/riven-linux/guides/try-linux-without-installing/": "8dd7e98c86b40e63",
   "https://lenzebest-max.github.io/riven-linux/guides/windows-10-support-ended/": "dfb00ad4d7ffd489",
   "https://lenzebest-max.github.io/riven-linux/guides/windows-apps-and-games-on-linux/": "11b09b79612be88e",
-  "https://lenzebest-max.github.io/terminal/": "db25aa7ad56a19bf"
+  "https://lenzebest-max.github.io/terminal/": "6e5198fab4a28455"
  }
 }
