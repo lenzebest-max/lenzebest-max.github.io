@@ -1,9 +1,7 @@
-# Meridian AI
+# Atlas by Meridian
 
-The website of Meridian, an independent, experimental AI research project.
+The website of Atlas, an AI assistant for Windows with a desktop app and an agent for the terminal.
 
-**[Open the site](https://lenzebest-max.github.io/)** · **[How to run AI on your own PC](https://lenzebest-max.github.io/research/run-ai-on-your-own-pc/)**
+**[Open the site](https://lenzebest-max.github.io/)** · **[Set up the desktop app](https://lenzebest-max.github.io/desktop/)** · **[Set up the terminal agent](https://lenzebest-max.github.io/terminal/)**
 
-- A chat that runs a small open model inside your browser is being tested and is not open yet.
-- Atlas, the assistant for Windows, is a preview and has not been released yet. No model files are in this repository.
-- These files are generated. This project is not related to other companies or projects called Meridian.
+These files are generated. The downloads are in [lenzebest-max/atlas](https://github.com/lenzebest-max/atlas/releases/latest). This project is not related to other companies or projects called Meridian.
