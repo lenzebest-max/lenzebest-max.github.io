@@ -23,7 +23,7 @@ $work = Join-Path ([IO.Path]::GetTempPath()) ('atlas-' + [guid]::NewGuid().ToStr
 try {
   Write-Host 'Downloading Atlas...'
   $zip = Join-Path $work 'atlas.zip'; Invoke-WebRequest -UseBasicParsing 'https://github.com/lenzebest-max/atlas/releases/latest/download/Atlas-Terminal.zip' -OutFile $zip
-  if ((Get-FileHash $zip -Algorithm SHA256).Hash -ne 'b74301534183bd016bd690356daec322dacc8c583576730896bf8bd857045555') { throw 'The download does not match this script. Run the command again in a few minutes.' }
+  if ((Get-FileHash $zip -Algorithm SHA256).Hash -ne 'b70f0c279886f0d32fddf0b66a9fb913e46597800893b01b62bdfba527f942ed') { throw 'The download does not match this script. Run the command again in a few minutes.' }
   $new = Join-Path $work 'new'; Expand-Archive -LiteralPath $zip -DestinationPath $new
   if (-not (Test-Path "$new\bin\atlas.cmd")) { throw 'The download is not complete.' }
   Stop-Atlas; if (Test-Path -LiteralPath $dir) { Remove-Item -LiteralPath $dir -Recurse -Force }
